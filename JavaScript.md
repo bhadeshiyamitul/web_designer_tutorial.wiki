@@ -85,4 +85,41 @@
   * try-catch:
     * Used to handle errors gracefully by trying a block of code for errors and catching any exceptions that may occur.
   
+## Functions:
 
+* Declaring Functions:
+  * Functions are blocks of code designed to perform a specific task. They are declared using the function keyword followed by a name and optional parameters.
+
+* Parameters and Arguments:
+  * Parameters are variables declared in a function's definition. Arguments are the values passed into a function when it is called.
+
+* Return Statements:
+  * The return statement is used to specify the value returned by a function.
+
+* Arrow Functions:
+  * Arrow functions are a concise way to write functions in JavaScript, introduced in ECMAScript 6.
+
+## Arrays and Objects:
+
+* Creating Arrays and Objects:
+  * Arrays and objects are used to store collections of data. Arrays store data in a list-like structure, while objects store data in key-value pairs.
+
+* Accessing and Modifying Elements:
+  * Elements in arrays and properties in objects can be accessed and modified using square brackets [] or dot notation '.'.
+
+* Array Methods:
+  * Elements in arrays and properties in objects can be accessed and modified using square brackets [] or dot notation '.'.
+
+* Object Methods:
+  * Objects have built-in methods such as keys, values, and entries for working with object properties.
+
+## Scope and Closures:
+
+* Understanding Scope:
+  * Scope refers to the visibility and accessibility of variables in different parts of the code.
+
+* Function Scope vs Block Scope:
+  * Variables declared with var have function scope, meaning they are accessible within the function in which they are declared. Variables declared with let and const have block scope, meaning they are accessible only within the block in which they are declared.
+
+* Closure Concepts:
+  * Closures occur when a function is able to remember and access its lexical scope even when it is executed outside that scope.
