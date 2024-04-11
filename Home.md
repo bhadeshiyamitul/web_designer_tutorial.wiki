@@ -27,7 +27,7 @@
 
 ## CSS Integration
 
-* * ### Tailwind CSS
+ * ### Tailwind CSS
     * Install Tailwind CSS using npm:
       * **npm install tailwindcss**
     * Create a tailwind.config.js file for customizing Tailwind's configuration.
