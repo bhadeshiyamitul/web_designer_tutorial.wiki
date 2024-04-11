@@ -10,13 +10,13 @@
 ## Semantic HTML
 
 * Use semantic HTML tags to enhance the structure and meaning of your content:
-* * <header> for the top section of your webpage.
-* * <nav> for navigation menus.
-* * <main> for the main content area.
-* * <section> for thematic grouping of content.
-* * <article> for standalone content.
-* * <aside> for sidebar content.
-* * <footer> for the bottom section of your webpage.
+  * <header> for the top section of your webpage.
+  * <nav> for navigation menus.
+  * <main> for the main content area.
+  * <section> for thematic grouping of content.
+  * <article> for standalone content.
+  * <aside> for sidebar content.
+  * <footer> for the bottom section of your webpage.
 
 ## Forms and Inputs
 
