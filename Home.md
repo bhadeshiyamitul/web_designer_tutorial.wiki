@@ -40,12 +40,12 @@
       * Leverage Bootstrap's responsive grid system for layout design.
 
 *   ### Sass
-  * Install Sass using npm:
-    * **npm install sass**
-  * Create a styles.scss file for writing Sass code.
-  * Utilize Sass features like variables, mixins, nesting, and partials for modular and maintainable stylesheets.
-  * Compile Sass into CSS using the command:
-    * **sass input.scss output.css**
+    * Install Sass using npm:
+      * **npm install sass**
+    * Create a styles.scss file for writing Sass code.
+    * Utilize Sass features like variables, mixins, nesting, and partials for modular and maintainable stylesheets.
+    * Compile Sass into CSS using the command:
+      * **sass input.scss output.css**
 
 ## Responsive Design
 * Use media queries in CSS to create responsive designs that adapt to different screen sizes.
