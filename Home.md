@@ -32,7 +32,7 @@
       * **npm install tailwindcss**
     * Create a tailwind.config.js file for customizing Tailwind's configuration.
     * Set up a styles.css file and include Tailwind CSS styles using @tailwind base;, @tailwind components;, and @tailwind utilities; directives.
-* * * Use Tailwind CSS utility classes in your HTML to style elements rapidly.
+    * Use Tailwind CSS utility classes in your HTML to style elements rapidly.
 
 * * ### Bootstrap
   * Link Bootstrap CSS and JavaScript files in your HTML file using CDN or local files.
