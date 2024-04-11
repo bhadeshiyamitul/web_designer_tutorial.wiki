@@ -35,7 +35,7 @@
 * * * Use Tailwind CSS utility classes in your HTML to style elements rapidly.
 
 * * ### Bootstrap
-* * * Link Bootstrap CSS and JavaScript files in your HTML file using CDN or local files.
+  * Link Bootstrap CSS and JavaScript files in your HTML file using CDN or local files.
 * * * Utilize Bootstrap's predefined CSS classes for styling components such as buttons, forms, navigation bars, and more.
 * * * Leverage Bootstrap's responsive grid system for layout design.
 
