@@ -123,3 +123,34 @@
 
 * Closure Concepts:
   * Closures occur when a function is able to remember and access its lexical scope even when it is executed outside that scope.
+
+## Intermediate JavaScript:
+
+* DOM Manipulation:
+  * Introduction to the DOM:
+    * The Document Object Model (DOM) is a programming interface for web documents. It represents the structure of HTML documents as a tree-like structure where each node represents an element, attribute, or text in the document.
+
+  * Selecting DOM Elements:
+    * JavaScript provides methods like getElementById, getElementsByClassName, querySelector, and querySelectorAll to select elements from the DOM based on their IDs, classes, or CSS selectors.
+
+  * Modifying DOM Elements:
+    * Once DOM elements are selected, their properties like innerHTML, textContent, setAttribute, and style can be modified to change their content, appearance, or behavior.
+
+  * Event Handling:
+    * Events are actions or occurrences that happen in the browser, such as mouse clicks, key presses, or page load. JavaScript can listen for these events and execute code in response using event listeners.
+
+* Asynchronous JavaScript:
+  * Introduction to Asynchronous Programming:
+    * Asynchronous programming allows JavaScript to perform tasks concurrently without blocking the execution of other code. This is crucial for handling operations such as fetching data from a server or reading files.
+
+  * Callback Functions:
+    * Callback functions are functions passed as arguments to other functions, which are then executed once a certain task is completed. They are commonly used in asynchronous operations to handle the result of the operation.
+
+  * Promises:
+    * Promises are objects representing the eventual completion or failure of an asynchronous operation. They provide a cleaner and more structured way to handle asynchronous code compared to callbacks.
+
+  * Async/Await:
+    * Async/Await is a syntactic sugar built on top of promises, introduced in ECMAScript 2017. It allows asynchronous code to be written in a synchronous-like manner, making it easier to read and understand.
+
+
+  
